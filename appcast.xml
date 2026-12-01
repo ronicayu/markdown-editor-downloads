@@ -7,6 +7,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed and notarized Markdown Editor updates. Items are added only after verification.</description>
     <language>en</language>
     <item>
+      <title>Markdown Editor 0.1.4-beta.2 (Experimental)</title>
+      <sparkle:channel>experimental</sparkle:channel>
+      <pubDate>Tue, 01 Dec 2026 04:29:37 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.3</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ronicayu/markdown-editor-downloads/releases/download/v0.1.4-beta.2/Markdown-Editor-0.1.4-beta.2-universal-macos-installer-notarized.dmg" length="8327807" type="application/x-apple-diskimage" sparkle:version="0.1.4b2" sparkle:shortVersionString="0.1.4-beta.2" sparkle:edSignature="xVdLBySJdSuRHynUxFpjAkMBR92xw4VJciA9f1EoBPkUeZllvKsxXo0B6RX42yLzvZqqvgh+/0YdKN7wnvjlBw=="></enclosure>
+    </item>
+    <item>
       <title>Markdown Editor 0.1.4-beta.1 (Experimental)</title>
       <sparkle:channel>experimental</sparkle:channel>
       <pubDate>Mon, 30 Nov 2026 06:44:48 +0000</pubDate>
@@ -70,6 +77,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jBxdPlBAfnPSEKl1en+OD+dmB3oUS9C9IeqGvFrbe6OLph3PJs01fUehDZXparkGeeDQ7wsn0+wL1WMbhAAdCw==
-length: 6835
+edSignature: LgsUcYGlK/5H3FSCNxj3TKQQ2dhd/oUmMczySmjMtpnt4IRS3VeUuaSJRKXdHnx1WR+rdo17soN0bpX+Nti8BQ==
+length: 7530
 -->
